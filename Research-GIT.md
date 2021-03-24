@@ -1,1 +1,2 @@
-Welcome to the swe573 wiki!
+# GIT
+Git is a distributed version control system. It tracks all the changes in source files so that users can obtain a record of what has been done in a specific phase of the project. Git also makes collaboration between developers and other counterparts easy. Altough there are other version control systems like Subversion and Mercurial, Git stands out as the most popular one.
