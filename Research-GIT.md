@@ -14,3 +14,6 @@ The most common Git commands are summarized as below:
 * _git clone_: Create a local copy of remote repository
 * _git pull_: Get changes from remote repository to the local repository
 * _git push_: Send changes in the local repository to the remote repository 
+
+# GITHUB
+***
