@@ -4,13 +4,13 @@ Git is a distributed version control system. It tracks all the changes in source
 The most common Git commands are summarized as below:
 
 * _git init_: Initialize an empty Git repository.
-* git add: Add files to the staging area.
-* git commit: Record the changes in local repository and assign an ID.
-* git status: Get the current working branch.
-* git branch: Change branch, create a new branch or delete a branch
-* git checkout: Start working in a different branch
-* git merge: Combine the changes from one branch to another
-* git remote: Connect the local repository to the remote repository
-* git clone: Create a local copy of remote repository
-* git pull: Get changes from remote repository to the local repository
-* git push: Send changes in the local repository to the remote repository 
+* _git add_: Add files to the staging area.
+* _git commit_: Record the changes in local repository and assign an ID.
+* _git status_: Get the current working branch.
+* _git branch_: Change branch, create a new branch or delete a branch
+* _git checkout_: Start working in a different branch
+* _git merge_: Combine the changes from one branch to another
+* _git remote_: Connect the local repository to the remote repository
+* _git clone_: Create a local copy of remote repository
+* _git pull-: Get changes from remote repository to the local repository
+* _git push_: Send changes in the local repository to the remote repository 
