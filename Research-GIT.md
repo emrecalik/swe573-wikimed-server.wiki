@@ -3,7 +3,7 @@ Git is a distributed version control system. It tracks all the changes in source
 
 The most common Git commands are summarized as below:
 
-* git init: Initialize an empty Git repository.
+* _git init_: Initialize an empty Git repository.
 * git add: Add files to the staging area.
 * git commit: Record the changes in local repository and assign an ID.
 * git status: Get the current working branch.
