@@ -4,4 +4,4 @@ Wikidata is a central storage for knowledge and data. Any content in wikidata is
 Wikidata provides API access via Wikidata Query Service (WDQS). Developers can access data by running queries through SPARQL endpoints. However, it is not practical to fetch and edit data or perform large-scale analyses by using only SPARQL. Wikidata Toolkit is a java library developed for that purpose.
 
 # Wikidata Toolkit
-Wikidata Toolkit source code can be found [https://github.com/Wikidata/Wikidata-Toolkit](https://github.com/Wikidata/Wikidata-Toolkit) 
+Wikidata Toolkit source code can be found at [https://github.com/Wikidata/Wikidata-Toolkit](https://github.com/Wikidata/Wikidata-Toolkit). 
