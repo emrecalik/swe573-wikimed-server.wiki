@@ -12,5 +12,5 @@ The most common Git commands are summarized as below:
 * _git merge_: Combine the changes from one branch to another
 * _git remote_: Connect the local repository to the remote repository
 * _git clone_: Create a local copy of remote repository
-* _git pull-: Get changes from remote repository to the local repository
+* _git pull_: Get changes from remote repository to the local repository
 * _git push_: Send changes in the local repository to the remote repository 
