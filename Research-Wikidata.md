@@ -1,1 +1,1 @@
-ddd
+Wikidata is a central storage for knowledge and data. Any content in wikidata is described as item. Each item has certain identifiers like label, description and aliases. Items can be readable and editable by human and machines. All wiki related projects like Wikipedia and Wikisource store their contents in Wikidata. Wikidata is a free service so using data in Wikidata is allowable for any purpose. 
