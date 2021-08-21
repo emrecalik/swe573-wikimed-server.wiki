@@ -1,6 +1,6 @@
-### Project Name: WikiMed
+# Project Name: WikiMed
 
-### Index:
+# Index:
 1. [Research GIT](https://github.com/emrecalik/swe573-wikimed-server/wiki/1.-Research-GIT)
 2. [Research Wikidata](https://github.com/emrecalik/swe573-wikimed-server/wiki/2.-Research-Wikidata)
 3. [Project Description](https://github.com/emrecalik/swe573-wikimed-server/wiki/3.-Project-Description)
